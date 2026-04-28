@@ -5,3 +5,5 @@ uploads/
 uploads_secure/
 semgrep-results.json
 semgrep-results.txt
+token.txt
+token.txt
